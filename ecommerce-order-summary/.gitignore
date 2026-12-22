@@ -1,0 +1,8 @@
+.venv/
+.venv-mac/
+__pycache__/
+*.pyc
+*.log
+*.xlsx
+*.xls
+*.csv
