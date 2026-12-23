@@ -2,7 +2,11 @@
 
 在 Windows 或 macOS 本机导入拼多多、淘宝和抖音订单工作簿，预览汇总并下载 Excel。应用仅监听本机地址，原始文件保持只读。最近三次导出保存在当前进程的内存中，关闭应用后清除。
 
-## 启动
+## Windows 免安装版
+
+[下载 Windows 免安装版](https://github.com/juanguolibai/tools/releases/tag/order-summary-v1.1.0)。下载 `ecommerce-order-summary-windows-x64.exe` 后双击，工具会自动打开浏览器。使用期间保留「订单汇总工具正在运行」窗口，关闭窗口即可退出。
+
+## 从源码启动
 
 先安装 Python 3.10 或更高版本，再下载并解压整个仓库，进入 `ecommerce-order-summary` 文件夹。
 
