@@ -6,11 +6,11 @@
 
 ## Windows 免安装版
 
-[下载 Windows 免安装版](https://github.com/juanguolibai/tools/releases/tag/order-summary-v1.1.0)。下载 `ecommerce-order-summary-windows-x64.exe` 后双击，工具会自动打开浏览器。此版本关闭小窗口会退出工具。
+[下载 Windows 免安装版 · 最新版下载](https://github.com/juanguolibai/tools/releases/latest/download/ecommerce-order-summary-windows-x64.exe)。下载 `ecommerce-order-summary-windows-x64.exe` 后双击，工具会自动打开浏览器。
 
-### 源码更新 · Windows 托盘
+### Windows 托盘
 
-新版桌面启动器支持把小窗口收起到系统托盘。此更新需要从最新源码启动或重新打包。
+从 v1.2.0 起，Windows 免安装版支持系统托盘。
 
 - 点右上角 **×**，窗口隐藏到任务栏右下角的系统托盘。浏览器里的汇总页面仍可使用，最近三次导出也会保留。
 - 找不到图标时，点任务栏右下角的 **^** 展开隐藏图标。左键点击绿色柱状图图标可恢复窗口。右键菜单可选择「显示窗口」或「打开汇总页面」。
